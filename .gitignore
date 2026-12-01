@@ -1,2 +1,12 @@
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
 dub_temp/
+
+# Hugging Face token
 hf_token.py
